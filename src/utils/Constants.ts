@@ -28,21 +28,21 @@ export type Feature = {
 
 export const FEATURES: Feature[] = [
   {
-    title: "Diverse Product Portfolio",
+    title: "Extensive Product Range",
     description:
-      "A diverse range of registered-brand products for every business need.",
+      "A wide selection of registered-brand products meets diverse business requirements.",
     image: Images.featurePortfolio,
   },
   {
-    title: "International Sourcing",
+    title: "Global Product Sourcing",
     description:
-      "Products sourced and manufactured across Asia, the Middle East, and Europe.",
+      "Products that are sourced and produced all over Asia, the Middle East and Europe.",
     image: Images.featureSourcing,
   },
   {
-    title: "Brand Partnerships",
+    title: "Brand Collaborations",
     description:
-      "Distribution of registered brands with an emphasis on long-term business relationships.",
+      "Distributing registered brands and establishing long-term business partnerships.",
     image: Images.featurePartnerships,
   },
 ];
@@ -50,23 +50,23 @@ export const FEATURES: Feature[] = [
 export const SERVICES = [
   {
     number: "01",
-    title: "Product Distribution",
-    description: "Distribution of products from registered brands.",
+    title: "Product Supply Services",
+    description: "Providing products from a wide range of registered brands.",
   },
   {
     number: "02",
-    title: "Global Sourcing",
-    description: "Products sourced from international markets.",
+    title: "International Sourcing",
+    description: "Sourcing products from markets across the globe.",
   },
   {
     number: "03",
-    title: "Business Partnerships",
-    description: "Connecting businesses and brand partners.",
+    title: "Business Collaborations",
+    description: "Establishing links between businesses and brand partners.",
   },
   {
     number: "04",
-    title: "Product Enquiries",
-    description: "Helping customers enquire about available products.",
+    title: "Product Assistance",
+    description: "Facilitating customers with enquiries about available products.",
   },
 ];
 
@@ -91,7 +91,7 @@ export const BRANDS: Brand[] = [
   },
 ];
 
-// Order used by the "Connecting Trusted Brands" marquee
+// Order used by the "Our Global Brand Associations" marquee
 export const MARQUEE_BRANDS: Brand[] = [BRANDS[0], BRANDS[1], BRANDS[2]];
 
 export type Product = {
@@ -160,15 +160,16 @@ export const PRODUCTS: Product[] = [
 export const MARKETS = [
   {
     region: "Asia",
-    description: "A diverse range of products from regional manufacturers.",
+    description: "Check out a range of products from Asian manufacturers.",
   },
   {
     region: "Middle East",
-    description: "Products from suppliers across the region",
+    description:
+      "Explore products from companies that are trusted manufacturers and suppliers in the region.",
   },
   {
     region: "Europe",
-    description: "Access to products from European sources.",
+    description: "Get access to a variety of products from European markets.",
   },
 ];
 

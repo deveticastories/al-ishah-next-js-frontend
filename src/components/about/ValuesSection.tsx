@@ -20,9 +20,9 @@ export default function ValuesSection() {
     <section className="mt-24 bg-values-bg pb-24 pt-24 lg:mt-[159px] lg:pb-[145px] lg:pt-[127px]">
       <Container>
         <SectionHeading className="text-center leading-[1.12] text-black lg:leading-[1.12]">
-          The Values That Move
+          The Principles That Guide
           <br />
-          Us Forward
+          Our Journey
         </SectionHeading>
 
         {/* Dark values bar overlaps the top of the white vision/mission card */}

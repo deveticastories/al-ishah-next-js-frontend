@@ -65,46 +65,46 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
       ],
     },
     hero: {
-      title: ["Dakota Drainages & Pedestals"],
+      title: ["Dakota Drainage Channel, Drainages & Pedestals"],
       description:
-        "Explore Dakota’s Range Of Drainage Channels, Catch Pits, Floor Support Systems, And Tile Levelling Products For Building And Outdoor Applications.",
+        "Visit Dakota to find drainage channels, catch pits, floor support systems and tile levelling solutions for modern construction and outdoor projects.",
       image: Images.dakotaHero,
       imageAlt: "Dakota drainage channel with galvanized steel grating",
       darken: true,
     },
     about: {
-      title: ["Practical Products For Building", "& Outdoor Applications"],
+      title: ["Essential Products for Construction", "& Exterior Spaces"],
       description:
-        "Dakota's product range featured in our catalogue includes drainage systems and installation accessories in different designs, materials, and sizes. From outdoor drainage channels to adjustable floor support systems and tile levelling components, explore the available products and their specifications to identify the right option for your project. As a supplier for adjustable pedestals, raised floor systems and grating channels in the UAE, we help you source the right Dakota products for your site.",
+        "Dakota's product offerings featured in our catalogue encompass drainage systems and installation accessories in a variety of different designs, materials and sizes. Explore the products and their features from drainage channels on the outside to height-adjustable floor support to tile levelling products to determine which is right for your project. Dakota products are available in the UAE for adjustable pedestals, raised floor systems and grating channels, helping you to source the right product for your site.",
       image: Images.dakotaBrandAbout,
       imageAlt: "Modern home with landscaped outdoor space",
     },
     highlights: [
       {
-        title: "Multiple Product Categories",
-        description: "Drainage and installation products in one range.",
+        title: "Multiple Product Offerings",
+        description: "Full range of drainage and installation solutions.",
         icon: "box",
       },
       {
-        title: "Detailed Specifications",
-        description: "Review sizes and materials.",
+        title: "Product Dimensions & Materials",
+        description: "Discuss the various sizes, materials and technical specifications.",
         icon: "document",
       },
       {
-        title: "Product Enquiries",
-        description: "Get in touch with our team.",
+        title: "Product Consultation",
+        description: "Reach out to our staff for product information and support.",
         icon: "chat",
       },
     ],
     catalogue: {
-      title: "Explore Dakota Products",
+      title: "Discover Dakota’s Product Range",
       description:
-        "Browse the product range by category to find available options, sizes, materials, and technical specifications.",
+        "Check out the product range to see which products are available, their sizes, materials and technical specifications.",
       products: [
         {
           id: "arkimade-paving",
-          title: "Arkimade For Paving",
-          description: "Adjustable raced floor system for Tiles.",
+          title: "Arkimede For Paving",
+          description: "Adjustable Floor Support Systems for Tiles.",
           image: Images.dakotaArkimadePaving,
           specs: [
             { label: "Application", value: "Raised paving" },
@@ -112,15 +112,15 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           ],
           details: {
             overview:
-              "Race Floor System pedestals for raised paving tiles. The adjustable heads level the floor over uneven surfaces, with six height ranges up to 1000 mm with extension.",
+              "Leveling pedestals for raised paving tiles to correct uneven surfaces. Six height options are available, with extensions allowing heights of up to 1000 mm.",
             images: [
               {
                 src: Images.dakotaArkimadePavingInstalled,
-                alt: "Arkimade pedestals supporting raised paving tiles",
+                alt: "Arkimede pedestals supporting raised paving tiles",
               },
               {
                 src: Images.dakotaArkimadePavingPedestals,
-                alt: "Arkimade paving pedestals at different heights",
+                alt: "Arkimede paving pedestals at different heights",
               },
             ],
             groups: [
@@ -141,8 +141,8 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
         },
         {
           id: "arkimade-decking",
-          title: "Arkimade For Decking",
-          description: "Adjustable raced floor pedestal system for WPC wood.",
+          title: "Arkimede For Decking",
+          description: "Adjustable Pedestal Systems for WPC Decking.",
           image: Images.dakotaArkimadeDecking,
           specs: [
             { label: "Application", value: "Decking" },
@@ -150,15 +150,15 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           ],
           details: {
             overview:
-              "Race Floor System pedestals for decking. They support timber decking joists above paving or ground, with six height ranges up to 1000 mm with extension.",
+              "Pedestals that support timber decking joists over paved surfaces or the ground for raised decking systems. Available in six height ranges, they can reach heights of up to 1000 mm with an extension.",
             images: [
               {
                 src: Images.dakotaArkimadeDeckingInstalled,
-                alt: "Arkimade pedestals supporting timber decking joists",
+                alt: "Arkimede pedestals supporting timber decking joists",
               },
               {
                 src: Images.dakotaArkimadeDeckingPedestals,
-                alt: "Arkimade decking pedestals",
+                alt: "Arkimede decking pedestals",
               },
             ],
             groups: [
@@ -180,7 +180,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
         {
           id: "outdoor-drainage-channels",
           title: "Outdoor Drainage Channels",
-          description: "Drainage channels for outdoor applications.",
+          description: "Outdoor Drainage Channel Systems.",
           image: Images.dakotaOutdoorChannels,
           specs: [
             { label: "Materials", value: "Ductile iron, HDPE plastic" },
@@ -189,7 +189,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           ],
           details: {
             overview:
-              "Drainage channels for outdoor use, available with ductile iron or HDPE plastic gratings in three channel sizes. Certified to EN 1433.",
+              "Exterior equipment drainage channel systems with ductile iron or HDPE plastic gratings and available in three size variations. Certified to EN 1433 Standard.",
             images: [
               {
                 src: Images.dakotaOutdoorChannelProduct,
@@ -214,9 +214,9 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
         {
           id: "drainage-channels-grates",
           title:
-            "Drainage channels for Indoors and outdoors with heavy loading capacity",
+            "Durable Drainage Channels for Indoor and Outdoor Areas",
           description:
-            "Channel options featuring different grate materials and designs.",
+            "Channel varieties available with different grating materials and design options.",
           image: Images.dakotaChannelsGrates,
           specs: [
             {
@@ -228,7 +228,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           ],
           details: {
             overview:
-              "Drainage channels with stainless steel, galvanized steel or plastic grates in wave and slot designs, rated for A-125 loading.",
+              "Wave and slot stainless steel, galvanised steel or plastic drainage channel systems to resist A-125 loading.",
             images: [
               {
                 src: Images.dakotaChannelsGratesDetail,
@@ -251,7 +251,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
         {
           id: "plastic-drainage-channels",
           title: "PVC drainage channels",
-          description: "Plastic drainage channel options with PVC grating",
+          description: "PVC drainage channel options supplied with compatible PVC grating.",
           image: Images.dakotaPlasticChannels,
           specs: [
             { label: "Materials", value: "PVC plastic, PVC grating" },
@@ -260,7 +260,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           ],
           details: {
             overview:
-              "PVC plastic drainage channels supplied with PVC grating, rated for A-125 loading.",
+              "Matching PVC grates are installed on PVC drainage channels to meet an A-125 load rating for use in applications that demand an A-125 load rating.",
             images: [
               {
                 src: Images.dakotaPlasticChannelProduct,
@@ -285,7 +285,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           id: "pvc-catch-pits",
           title: "PVC Catch Pits & Gully Gratings",
           description:
-            "Catch pit and grating components in several square sizes",
+            "Catch pit systems and matching grating components available in multiple square dimensions.",
           image: Images.dakotaCatchPits,
           specs: [
             { label: "Materials", value: "PVC" },
@@ -297,7 +297,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           ],
           details: {
             overview:
-              "PVC catch pits with matching gully gratings in five square sizes, rated for A-125 loading.",
+              "PVC catch pits come in 5 different square sizes and have compatible gully gratings and A-125 load rating.",
             images: [
               {
                 src: Images.dakotaCatchPitsDetail,
@@ -316,14 +316,14 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
         },
         {
           id: "tile-levelling-system",
-          title: "Tile leveling systems for indoor and outdoor tiles",
+          title: "Tile Levelling Solutions for Interior and Exterior Applications",
           description:
-            "Tile installation components presented in the Dakota catalogue.",
+            "Tile installation accessories included in Dakota's product catalogue.",
           image: Images.dakotaTileLevelling,
           specs: [{ label: "Components", value: "Wedges, clips, cylinders" }],
           details: {
             overview:
-              "Tile levelling components used together during tile installation for an even, level finish.",
+              "Tile installation accessories that are intended to be used in combination to provide a smooth, even and level surface finish.",
             images: [
               {
                 src: Images.dakotaTileLevellingDetail,
@@ -338,55 +338,55 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
       ],
     },
     cta: {
-      title: ["Looking For A Dakota", "Product?"],
+      title: ["Explore Dakota's", "Product Solutions"],
       description:
-        "Tell us which product or specification you need. Contact Al Ihsas General Trading LLC for product enquiries and availability.",
+        "Submit your product requirements and contact Al Ihsas General Trading LLC for enquiries and availability information.",
     },
   },
   keves: {
     brandId: "keves",
     hero: {
-      title: ["Keves Roof", "Drainage Solutions"],
+      title: ["Keves Roof", "Drainage Systems & Solutions"],
       description:
-        "Explore Keves Scupper And Dome Drains, Built With Cast Iron Bodies And Aluminium Grills For Roof Drainage Applications.",
+        "Efficient roof drainage with Keves scupper and dome drains with cast iron body and aluminium grilles.",
       imageAlt: "Building products on a tiled floor",
       darken: true,
     },
     about: {
-      title: ["Durable Drains For", "Roofs & Terraces"],
+      title: ["Roof & Terrace", "Drainage Solutions"],
       description:
-        "Keves' product range featured in our catalogue includes 3-inch and 4-inch scupper and dome drains made with a cast iron body and aluminium grill. Explore the available products and their specifications to identify the right option for your project.",
+        "Keves offers a range of 4-inch and 3-inch scupper and dome drains in a catalogue with cast iron bodies and long-lasting aluminium grill components. Browse the available products and their specifications to find the most suitable solution for your project requirements.",
       image: Images.kevesBrandAbout,
       imageAlt: "Keves dome drain and scupper drain",
       imageFit: "contain",
     },
     highlights: [
       {
-        title: "Roof Drainage Range",
-        description: "Scupper and dome drains in one range.",
+        title: "Roof Drainage Product Selection",
+        description: "Explore scupper and dome drain options within a single product range.",
         icon: "box",
       },
       {
-        title: "Detailed Specifications",
-        description: "Review sizes and materials.",
+        title: "Product Dimensions & Materials",
+        description: "Find essential information about available sizes and materials.",
         icon: "document",
       },
       {
-        title: "Product Enquiries",
-        description: "Get in touch with our team.",
+        title: "Enquiry & Assistance",
+        description: "Connect with our team for product-related assistance.",
         icon: "chat",
       },
     ],
     catalogue: {
-      title: "Explore Keves Products",
+      title: "Browse Keves' Product Collection",
       description:
-        "Browse the product range to find available options, sizes, materials, and technical specifications.",
+        "Check out the product range to see which products are available, their sizes, materials and technical specifications.",
       products: [
         {
           id: "scupper-drain",
           title: "Scupper Drain",
           description:
-            "Scupper drain with a cast iron body and aluminium grill.",
+            "Scupper Drain System with Cast Iron Construction and Aluminium Grill.",
           image: Images.kevesScupperDrain,
           specs: [
             { label: "Sizes", value: "3″, 4″" },
@@ -394,7 +394,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           ],
           details: {
             overview:
-              "A scupper drain available in 3-inch and 4-inch sizes, with a cast iron body and an aluminium grill.",
+              "Available in 3-inch and 4-inch sizes, these scupper drains have a cast iron body and an aluminium grill.",
             images: [
               {
                 src: Images.kevesScupperDrain,
@@ -413,7 +413,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
         {
           id: "dome-drain",
           title: "Dome Drain",
-          description: "Dome drain with a cast iron body and aluminium grill.",
+          description: "Dome-Shaped Drain with Cast Iron Body and Aluminium Cover.",
           image: Images.kevesDomeDrain,
           specs: [
             { label: "Sizes", value: "3″, 4″" },
@@ -421,7 +421,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           ],
           details: {
             overview:
-              "A dome drain available in 3-inch and 4-inch sizes, with a cast iron body and an aluminium dome grill.",
+              "Featuring a cast iron body and aluminium dome grille, these dome drains come in two sizes: 3-inch and 4-inch.",
             images: [{ src: Images.kevesDomeDrain, alt: "Keves dome drain" }],
             groups: [
               { title: "Sizes", items: ["3″", "4″"] },
@@ -435,56 +435,56 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
       ],
     },
     cta: {
-      title: ["Looking For A Keves", "Product?"],
+      title: ["Explore Keves", "Product Solutions"],
       description:
-        "Tell us which product or specification you need. Contact Al Ihsas General Trading LLC for product enquiries and availability.",
+        "Submit your product requirements and contact Al Ihsas General Trading LLC for enquiries and availability information.",
     },
   },
   luxwares: {
     brandId: "luxwares",
     hero: {
-      title: ["LuxWares Check &", "Anti Flooding Valves"],
+      title: ["LuxWares Check Valves &", "Anti-Flooding Solutions"],
       description:
-        "Explore LuxWares Waste Water Check Valves And Locked Anti Flooding Valves By Torun Plastik, Built To Stop Sewer Backflow Into Buildings.",
+        "Discover LuxWares wastewater check valves and lockable anti-flooding valves from Torun Plastik, designed to prevent sewer backflow into buildings.",
       image: Images.luxwaresHero,
       imageAlt: "LuxWares locked anti flooding valve with water balance system",
       darken: true,
     },
     about: {
-      title: ["Backflow Protection For", "Waste Water Lines"],
+      title: ["Specialised Backflow Control for", "Wastewater Networks"],
       description:
-        "LuxWares, manufactured by Torun Plastik, offers PP check valves and locked anti flooding valves for waste water systems. They block sewer recoil, keep out pests such as mice and insects, and prevent sewage odours, with a removable top cover for easy cleaning. Explore the available products and their specifications to identify the right option for your project.",
+        "The LuxWares range of PP check valves and locking anti-flooding valves is manufactured by Torun Plastik for use in wastewater systems. These products can help prevent sewage backup and keep mice and insects out. In addition, they have a removable top cover for easy cleaning and maintenance. Research products and their characteristics to determine the appropriate product for the project, including stormwater drainage applications.",
       image: Images.luxwaresBrandAbout,
       imageAlt:
         "LuxWares locked anti flooding valves with stainless steel and plastic flaps",
     },
     highlights: [
       {
-        title: "Backflow Prevention Range",
-        description: "Check and anti flooding valves in one range.",
+        title: "Backflow Control Product Selection",
+        description: "Explore check valves and anti-flooding products within one range.",
         icon: "box",
       },
       {
-        title: "Detailed Specifications",
-        description: "Review sizes and materials.",
+        title: "Technical Product Specifications",
+        description: "Access product information, including sizes and material specifications.",
         icon: "document",
       },
       {
-        title: "Product Enquiries",
-        description: "Get in touch with our team.",
+        title: "Product Consultation",
+        description: "Reach out to us for enquiries and product-related support.",
         icon: "chat",
       },
     ],
     catalogue: {
-      title: "Explore LuxWares Products",
+      title: "Discover LuxWares Product Range",
       description:
-        "Browse the product range to find available options, sizes, materials, and technical specifications.",
+        "Check out the product range to see which products are available, their sizes, materials and technical specifications.",
       products: [
         {
           id: "plastic-check-valve",
           title: "75 mm Plastic Check Valve",
           description:
-            "Waste water check valve that stops sewer backflow, pests and odours.",
+            "Wastewater check valve designed to prevent sewer backflow, pest entry, and unpleasant odours.",
           image: Images.luxwaresCheckValve,
           specs: [
             { label: "Product code", value: "TP 1034" },
@@ -493,7 +493,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           ],
           details: {
             overview:
-              "A 75 mm PP waste water check valve that blocks sewer and infrastructure recoil, keeps mice and insects out of the building and prevents sewage odours. The top cover removes for easy, practical cleaning.",
+              "A 75 mm PP wastewater check valve that is engineered to prevent sewer and infrastructure backflow, to keep mice and insects out of buildings, and to reduce unpleasant sewage odours. The top cover is removable to enable easy cleaning and maintenance.",
             images: [
               {
                 src: Images.luxwaresCheckValve,
@@ -541,7 +541,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           id: "locked-anti-flooding-valve",
           title: "Locked Anti Flooding Valve",
           description:
-            "Lockable backflow valve with a built-in water balance level.",
+            "Backflow protection valve equipped with an integrated water-level balancing component.",
           image: Images.luxwaresAntiFloodingValve,
           specs: [
             { label: "Flap options", value: "Stainless steel, plastic" },
@@ -549,7 +549,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
           ],
           details: {
             overview:
-              "A locked anti flooding valve that keeps sewer water from flowing back into the building. A built-in water balance system (spirit level) helps set the valve level during installation, and it is available with a stainless steel or plastic flap.",
+              "This lockable anti-flooding valve reliably protects plumbing systems from backflows. It contains an inbuilt water balancing mechanism (spirit level), which helps in correct levelling for installation, and can be provided with either a stainless steel or plastic flap.",
             images: [
               {
                 src: Images.luxwaresAntiFloodingValveBalance,
@@ -575,9 +575,9 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
       ],
     },
     cta: {
-      title: ["Looking For A LuxWares", "Product?"],
+      title: ["Explore LuxWares", "Product Solutions"],
       description:
-        "Tell us which product or specification you need. Contact Al Ihsas General Trading LLC for product enquiries and availability.",
+        "Submit your product requirements and contact Al Ihsas General Trading LLC for enquiries and availability information.",
     },
   },
 };

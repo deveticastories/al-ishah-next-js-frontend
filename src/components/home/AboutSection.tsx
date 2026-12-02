@@ -27,13 +27,13 @@ export default function AboutSection() {
 
           <div className="mt-[50px] max-w-[505px] space-y-6 text-body leading-6 text-dark">
             <p>
-              Al Ihsas General Trading LLC proudly serves as an authorised distributor of a diverse
-              range of registered brands. Our product portfolio encompasses a wide variety of items
-              sourced and manufactured across Asia, the Middle East, and Europe.
+              As an authorised distributor of various registered brands, Al Ihsas General Trading
+              offers a diverse selection of products sourced and manufactured in Asia, the Middle
+              East and Europe.
             </p>
             <p>
-              We aim to connect businesses with a diverse selection of products while building
-              strong commercial relationships with our brand partners and customers.
+              The company&apos;s mission is to serve businesses with diverse products and strong
+              commercial relationships with brand partners and customers.
             </p>
           </div>
 

@@ -15,19 +15,19 @@ export default function ContactScreen() {
         <PageHero
           image={Images.contactHero}
           imageAlt="Drainage channel with black grating on a wet tiled floor"
-          title={["Let’s Talk"]}
-          description="Have A Question Or Need More Information About Our Products? We’re Here To Help. Get In Touch With Our Team For Product Enquiries, Quotations, And Support."
+          title={["Your Requirements Matter"]}
+          description="Need Additional Information Or Questions About Our Products? We’re Here To Help. Contact our team for product enquiries, quotations and support."
           darken
         />
         <ContactDetailsSection />
         <CtaBanner
           className="pb-[94px] pt-20 lg:pt-[113px]"
-          label="Support"
-          title={["How Can We Help You?"]}
-          description="Whether you’re looking for product details, pricing information, or assistance with an order, our team is ready to help you find the right solution."
+          label="Get Assistance"
+          title={["How May We Support Your Requirements?"]}
+          description="Reach out to our team to get product details, a quotation and place your order according to your needs."
           actions={
             <Button href="#enquiry" className="w-[187px]">
-              Contact Us
+              Connect With Us
             </Button>
           }
         />

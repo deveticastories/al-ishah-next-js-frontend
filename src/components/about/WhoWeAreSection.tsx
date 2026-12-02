@@ -18,7 +18,7 @@ export default function WhoWeAreSection() {
 
         <div className="lg:pt-1.5">
           <SectionLabel>Who We Are</SectionLabel>
-          <SectionHeading className="mt-2 text-black">Your Trusted Trading Partner</SectionHeading>
+          <SectionHeading className="mt-2 text-black">Building Trust Through Trade</SectionHeading>
           <p className="mt-[22px] max-w-[700px] text-body leading-6 text-dark">{ABOUT_INTRO}</p>
 
           <div className="mt-[30px] grid gap-9 sm:grid-cols-[355px_1fr]">

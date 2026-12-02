@@ -36,9 +36,9 @@ export default function WhyChooseSection() {
         <div className="lg:-ml-0.5">
           <SectionLabel>Why Al Ihsas</SectionLabel>
           <SectionHeading className="mt-3 text-black lg:leading-[1.14]">
-            Built On Quality, Driven
+            Founded on Quality,
             <br />
-            By Relationships
+            United by Trust
           </SectionHeading>
 
           <ul className="mt-[50px] max-w-[555px]">

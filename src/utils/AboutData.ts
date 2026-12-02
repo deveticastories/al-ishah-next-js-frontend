@@ -1,5 +1,5 @@
 export const ABOUT_INTRO =
-  "At Al Ihsas General Trading LLC, we connect dependable building and drainage products from registered brands and suppliers with the needs of our customers, making product sourcing simple, reliable and built on strong partnerships. Embracing technology and innovation, we aim to become a prominent general trading and distribution company in the Middle East.";
+  "We connect quality products for building and drainage from trusted brands and suppliers, helping businesses to meet their sourcing needs with confidence. Our objective is to be a world-class general trading and distributing company in the Middle East through technology and innovation, supporting building material companies with reliable access to products and long-term partnerships.";
 
 export const ABOUT_STATS = {
   products: { value: "1000+", label: "Products Supplied" },
@@ -9,44 +9,44 @@ export const ABOUT_STATS = {
 export type ValueIcon = "shield" | "handshake" | "globe" | "user";
 
 export const COMPANY_VALUES: { label: string; icon: ValueIcon }[] = [
-  { label: "Quality Assurance", icon: "shield" },
-  { label: "Trust & Reliability", icon: "handshake" },
-  { label: "Regional Reach", icon: "globe" },
-  { label: "Customer First", icon: "user" },
+  { label: "Quality Commitment", icon: "shield" },
+  { label: "Trust & Confidence", icon: "handshake" },
+  { label: "Global Sourcing Network", icon: "globe" },
+  { label: "Customer Satisfaction", icon: "user" },
 ];
 
 export const VISION_MISSION = [
   {
     title: "Our Vision",
     description:
-      "To become a prominent leader in the Middle East by offering a diverse range of building products, embracing technology and innovation, and delivering quality products with excellent service.",
+      "To build our reputation as a leading player in the Middle East through a wide selection of building materials, technological advances, innovation and quality product and service.",
   },
   {
     title: "Our Mission",
     description:
-      "To establish a robust supply chain that prioritises product quality, exceptional service, and customer satisfaction. We aim to support our customers’ business growth, enhance their sales performance, and develop strong, lasting relationships.",
+      "To establish a solid supply chain that provides quality products, great service and customer satisfaction, and enhances the business, sales and relationship-building.",
   },
 ];
 
 export const WHY_CHOOSE_US = [
   {
-    title: "Diverse Product Portfolio",
+    title: "Extensive Product Range",
     description:
-      "We offer a broad range of products from registered brands to serve varied business requirements.",
+      "We offer a wide choice of products from well-known brands that meet multiple business requirements.",
   },
   {
-    title: "International Sourcing Network",
+    title: "Global Supplier Partnerships",
     description:
       "Our products are sourced and manufactured across Asia, the Middle East, and Europe, connecting our customers with products from different regions.",
   },
   {
-    title: "Commitment to Quality",
+    title: "Quality Assurance Standards",
     description:
-      "We emphasise quality and product standards in our approach to sourcing and distribution.",
+      "In our sourcing and distribution method we specialise in quality and product standards.",
   },
   {
-    title: "Customer-Focused Service",
+    title: "Client-Oriented Service",
     description:
-      "We value customer satisfaction and aim to build dependable business relationships through attentive service and a clear understanding of customer needs.",
+      "We will ensure high quality customer service and make good business contacts through the development of trust and understanding of our customers’ needs.",
   },
 ];

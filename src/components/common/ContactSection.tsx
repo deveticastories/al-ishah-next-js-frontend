@@ -9,11 +9,11 @@ export default function ContactSection() {
       <Container className="grid gap-12 lg:grid-cols-[600px_580px] lg:justify-between xl:pl-[66px] xl:pr-[116px]">
         <div>
           <h2 className="font-heading text-[34px] font-medium leading-tight tracking-[-0.01em] text-black sm:text-[42px] lg:text-h2">
-            Let&rsquo;s Start A Conversation
+            Start a Business Conversation
           </h2>
           <p className="mt-[30px] max-w-[500px] text-body leading-[22px] text-footer-text lg:ml-1">
-            Have a product enquiry or interested in working with us? Send us your requirements, and
-            our team can follow up with you.
+            Looking for a product inquiry or would like to form a business partnership? Share your
+            requirements with us, and our team will get back to you.
           </p>
           <Image
             src={Images.contactFactory}

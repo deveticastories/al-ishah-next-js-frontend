@@ -18,9 +18,9 @@ export default function MarketsSection() {
         <div className="lg:-ml-[9px] lg:-mt-[40px]">
           <SectionLabel>Our Markets</SectionLabel>
           <h2 className="mt-3 font-heading text-[34px] font-medium leading-[1.16] tracking-[-0.04em] sm:text-[42px] lg:text-h2">
-            International Sourcing.
+            Global Product Sourcing.
             <br />
-            Diverse Opportunities.
+            Diverse Business Prospects.
           </h2>
 
           <dl className="mt-12 space-y-[14px]">
@@ -34,8 +34,8 @@ export default function MarketsSection() {
           </dl>
 
           <p className="mt-[70px] max-w-[573px] rounded-sm bg-market-note px-[23px] py-[13px] text-body leading-6 text-white/90">
-            Through our diverse sourcing network, we aim to connect businesses with products that
-            meet their requirements
+            The extensive sourcing network helps us link businesses to products, which matches
+            their needs and requirements.
           </p>
         </div>
       </Container>

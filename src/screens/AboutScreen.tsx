@@ -19,15 +19,15 @@ export default function AboutScreen() {
         <PageHero
           image={Images.aboutHero}
           imageAlt="Warehouse workers beside a parcel conveyor"
-          title={["Connecting Global Brands", "with Business Needs"]}
-          description="Al Ihsas General Trading LLC Brings Together A Diverse Range Of Registered Brands And Quality Products Sourced Across Asia, The Middle East, And Europe To Meet Your Business Requirements."
+          title={["Aligning Global Brands", "with Business Needs"]}
+          description="Sourcing from Asia, the Middle East and Europe, we provide a diverse selection of registered brands and quality products to meet business requirements."
           actions={
             <>
               <Button href={Routes.products} className="w-[187px]">
-                Explore Products
+                Browse Products
               </Button>
               <Button href={Routes.contact} variant="outline" className="w-[187px]">
-                Contact Us
+                Enquire Now
               </Button>
             </>
           }
@@ -37,18 +37,13 @@ export default function AboutScreen() {
         <WhyChooseSection />
         <MarketsSection />
         <CtaBanner
-          label="Let’s Build A Stronger Partnership"
-          title={["Looking For Products For", "Your Business?"]}
-          description={`Explore our product range and discover how ${COMPANY_NAME} can support your business requirements.`}
+          label="Let's Collaborate"
+          title={["Exploring Products for", "Your Business Needs?"]}
+          description={`Get in touch with ${COMPANY_NAME} to learn more about our products, brand partnerships and potential business partnerships.`}
           actions={
-            <>
-              <Button href={Routes.products} className="w-[187px]">
-                Explore Products
-              </Button>
-              <Button href={Routes.contact} variant="outlinePrimary" className="w-[187px]">
-                Contact Us
-              </Button>
-            </>
+            <Button href="#contact" className="min-w-32 px-[18px]">
+              Enquire Now
+            </Button>
           }
         />
       </main>

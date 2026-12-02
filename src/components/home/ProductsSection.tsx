@@ -19,10 +19,10 @@ export default function ProductsSection() {
       <Container>
         <div className="text-center">
           <SectionLabel>Our Products</SectionLabel>
-          <SectionHeading className="mt-2 text-black">Explore Our Product Range</SectionHeading>
+          <SectionHeading className="mt-2 text-black">Discover Our Product Selection</SectionHeading>
           <p className="mx-auto mt-5 max-w-[530px] text-body leading-6 text-dark">
-            Discover a diverse portfolio of products from registered brands, sourced to serve
-            different business and industry requirements.
+            Explore a diverse selection of registered brand products catering to business,
+            industry and construction requirements.
           </p>
         </div>
 
@@ -65,7 +65,7 @@ export default function ProductsSection() {
 
         <div className="mt-[37px] text-center">
           <p className="text-body text-gray-text">
-            Browse our available products to find the right solutions for your needs
+            Browse our product collection and find solutions adapted to your requirements.
           </p>
           <Button href={Routes.products} className="mt-[22px] min-w-[168px] px-[18px]">
             View All Products

@@ -25,12 +25,12 @@ export default function HomeScreen() {
         <BrandsMarquee />
         <MarketsSection />
         <CtaBanner
-          label="Let's Work Together"
-          title={["Looking For Products For", "Your Business?"]}
-          description={`Get in touch with ${COMPANY_NAME} to enquire about our products, registered brands, and potential business partnerships.`}
+          label="Let's Collaborate"
+          title={["Exploring Products for", "Your Business Needs?"]}
+          description={`Get in touch with ${COMPANY_NAME} to learn more about our products, brand partnerships and potential business partnerships.`}
           actions={
             <Button href="#contact" className="min-w-32 px-[18px]">
-              Get a Quote
+              Enquire Now
             </Button>
           }
         />

@@ -61,12 +61,12 @@ async function BrandCatalogueContent({ params }: ProductsScreenProps) {
       <CatalogueSection catalogue={catalogue.catalogue} country={brand.country} />
       <CtaBanner
         className="pb-[72px] pt-20 lg:pt-[119px]"
-        label="Need Help Finding A Product?"
+        label="Looking for Product Information?"
         title={catalogue.cta.title}
         description={catalogue.cta.description}
         actions={
           <Button href={Routes.contact} className="w-[187px]">
-            Contact Us
+            Talk to Our Team
           </Button>
         }
       />

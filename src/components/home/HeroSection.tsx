@@ -22,8 +22,8 @@ export default function HeroSection() {
           alt: "Aerial view of a cargo ship loaded with shipping containers",
         },
       ]}
-      title={["Connecting Global Brands.", "Delivering Quality Products."]}
-      description="Al Ihsas General Trading LLC Distributes A Diverse Range Of Registered Brands, With Products Sourced And Manufactured Across Asia, The Middle East, And Europe."
+      title={["Global Connections. Quality Trade.", "General Trading Companies in Dubai."]}
+      description="Representing a wide selection of registered brands, the company sources and distributes quality products manufactured across Asia, the Middle East and Europe."
       actions={
         <>
           <Button href={Routes.products} className="w-[187px]">
