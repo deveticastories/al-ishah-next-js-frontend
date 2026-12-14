@@ -65,7 +65,7 @@ async function BrandCatalogueContent({ params }: ProductsScreenProps) {
         title={catalogue.cta.title}
         description={catalogue.cta.description}
         actions={
-          <Button href={Routes.contact} className="w-[187px]">
+          <Button href={Routes.enquiry} className="w-[187px]">
             Talk to Our Team
           </Button>
         }

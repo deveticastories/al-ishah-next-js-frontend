@@ -26,7 +26,7 @@ export default function AboutScreen() {
               <Button href={Routes.products} className="w-[187px]">
                 Browse Products
               </Button>
-              <Button href={Routes.contact} variant="outline" className="w-[187px]">
+              <Button href={Routes.enquiry} variant="outline" className="w-[187px]">
                 Enquire Now
               </Button>
             </>

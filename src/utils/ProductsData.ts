@@ -24,7 +24,7 @@ export type HighlightIcon = "box" | "document" | "chat";
 export type BrandCatalogue = {
   brandId: string;
   // Search engine description and keywords for the brand page
-  seo?: { description: string; keywords: string[] };
+  seo?: { title?: string; description: string; keywords?: string[] };
   // Falls back to the shared products hero photo when a brand has no image of its own
   hero: {
     title: string[];
@@ -56,8 +56,9 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
   dakota: {
     brandId: "dakota",
     seo: {
+      title: "Al Ihsas | Dakota Drainage Channel UAE Supply Solutions Ltd.",
       description:
-        "Al Ihsas General Trading LLC is a supplier for adjustable pedestals, raised floor systems and grating channels in the UAE, distributing Dakota drainage and floor support products.",
+        "Al Ihsas is among trusted drainage channel suppliers, offering reliable drainage products and solutions for construction and infrastructure projects in the UAE.",
       keywords: [
         "supplier for adjustable pedestals in uae",
         "supplier raised floor in uae",
@@ -65,7 +66,7 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
       ],
     },
     hero: {
-      title: ["Dakota Drainage Channel, Drainages & Pedestals"],
+      title: ["Dakota Drainage Channel,", "Drainages & Pedestals"],
       description:
         "Visit Dakota to find drainage channels, catch pits, floor support systems and tile levelling solutions for modern construction and outdoor projects.",
       image: Images.dakotaHero,
@@ -345,6 +346,11 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
   },
   keves: {
     brandId: "keves",
+    seo: {
+      title: "Scupper Drain System | Al Ihsas Roof Drainage Solutions UAE!",
+      description:
+        "Discover Al Ihsas roof drainage products with a durable cast iron body and aluminium grill, designed to support reliable water flow in building projects in UAE.",
+    },
     hero: {
       title: ["Keves Roof", "Drainage Systems & Solutions"],
       description:
@@ -442,6 +448,11 @@ export const BRAND_CATALOGUES: Record<string, BrandCatalogue> = {
   },
   luxwares: {
     brandId: "luxwares",
+    seo: {
+      title: "Check Valve | Al Ihsas Trading & Drainage Solutions Provider",
+      description:
+        "Explore Al Ihsas product range, including reliable check valve solutions for stormwater drainage and building needs, sourced from trusted global brand partners.",
+    },
     hero: {
       title: ["LuxWares Check Valves &", "Anti-Flooding Solutions"],
       description:

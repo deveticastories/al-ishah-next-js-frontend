@@ -12,7 +12,7 @@ export async function generateMetadata(props: PageProps<"/products/[brand]">): P
   const brand = BRANDS.find((item) => item.id === brandId);
   const seo = BRAND_CATALOGUES[brandId]?.seo;
   return {
-    title: `${brand?.name ?? "Products"} Products | Al Ihsas General Trading LLC`,
+    title: seo?.title ?? `${brand?.name ?? "Products"} Products | Al Ihsas General Trading LLC`,
     description: seo?.description,
     keywords: seo?.keywords,
   };

@@ -84,7 +84,7 @@ export default function Header() {
         </nav>
 
         <div className="hidden md:block">
-          <Button href={Routes.contact} className="px-[18px]">
+          <Button href={Routes.enquiry} className="px-[18px]">
             Get a Quote
           </Button>
         </div>
@@ -137,7 +137,7 @@ export default function Header() {
               )}
             </div>
           ))}
-          <Button href={Routes.contact} className="mt-2 self-start">
+          <Button href={Routes.enquiry} onClick={() => setMenuOpen(false)} className="mt-2 self-start">
             Get a Quote
           </Button>
         </nav>

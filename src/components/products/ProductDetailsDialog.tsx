@@ -97,7 +97,7 @@ export default function ProductDetailsDialog({ ref, product, country }: ProductD
             ))}
           </dl>
 
-          <Button href={Routes.contact} className="mt-8 w-[187px]">
+          <Button href={Routes.enquiry} className="mt-8 w-[187px]">
             Enquire Now
           </Button>
         </div>

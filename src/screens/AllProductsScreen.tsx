@@ -85,7 +85,7 @@ export default function AllProductsScreen() {
           title={["Can’t Find What", "You’re Looking For?"]}
           description="Tell us about your project requirements and our team will help you source the right products."
           actions={
-            <Button href={Routes.contact} className="w-[187px]">
+            <Button href={Routes.enquiry} className="w-[187px]">
               Contact Us
             </Button>
           }

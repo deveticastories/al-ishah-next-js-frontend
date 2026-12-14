@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import AllProductsScreen from "@/screens/AllProductsScreen";
 
 export const metadata: Metadata = {
-  title: "Products | Al Ihsas General Trading LLC",
+  title: "Dubai General Trading LLC - Global Building Material Supply!",
   description:
-    "Browse all products supplied by Al Ihsas General Trading LLC in the UAE, including Dakota, Keves and LuxWares drainage, floor support and valve products.",
+    "Al Ihsas connects global brands with businesses through trusted sourcing, supplying quality products to Building material companies across key markets globally.",
 };
 
 export default function Page() {

@@ -9,6 +9,7 @@ type ButtonProps = {
   variant?: ButtonVariant;
   type?: "button" | "submit";
   className?: string;
+  onClick?: () => void;
 };
 
 const variants: Record<ButtonVariant, string> = {
@@ -23,19 +24,20 @@ export default function Button({
   variant = "primary",
   type = "button",
   className = "",
+  onClick,
 }: ButtonProps) {
   const classes = `inline-flex h-11 items-center whitespace-nowrap justify-center rounded px-7 font-heading text-button font-normal tracking-[-0.04em] transition-colors ${variants[variant]} ${className}`;
 
   if (href) {
     return (
-      <Link href={href} className={classes}>
+      <Link href={href} className={classes} onClick={onClick}>
         {children}
       </Link>
     );
   }
 
   return (
-    <button type={type} className={classes}>
+    <button type={type} className={classes} onClick={onClick}>
       {children}
     </button>
   );
