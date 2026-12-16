@@ -1,23 +1,20 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
-  FacebookIcon,
   GlobeIcon,
   InstagramIcon,
-  LinkedInIcon,
   MailIcon,
   PhoneIcon,
-  TwitterIcon,
+  YouTubeIcon,
 } from "@/components/icons/Icons";
 import { Gradients } from "@/utils/Colors";
 import { COMPANY_NAME, CONTACT_INFO, COPYRIGHT_YEAR, FOOTER_LINKS, NAV_LINKS } from "@/utils/Constants";
 import { Images } from "@/utils/Images";
 
+// Facebook, Twitter and LinkedIn are hidden for now; their icons remain in Icons.tsx
 const SOCIAL_LINKS = [
-  { label: "Instagram", href: "#", Icon: InstagramIcon },
-  { label: "LinkedIn", href: "#", Icon: LinkedInIcon },
-  { label: "Facebook", href: "#", Icon: FacebookIcon },
-  { label: "Twitter", href: "#", Icon: TwitterIcon },
+  { label: "Instagram", href: "https://www.instagram.com/alihsas_trading", Icon: InstagramIcon },
+  { label: "YouTube", href: "https://youtube.com/@alihsastrading", Icon: YouTubeIcon },
 ];
 
 type FooterProps = {
@@ -62,6 +59,8 @@ export default function Footer({ currentHref, className = "border-t border-foote
               <a
                 key={label}
                 href={href}
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label={label}
                 className="flex size-[34px] items-center justify-center bg-white text-social transition-colors hover:text-primary"
               >
